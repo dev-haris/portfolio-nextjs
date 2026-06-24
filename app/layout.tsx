@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Raleway, Source_Sans_3 } from 'next/font/google';
+import { Geist, Geist_Mono, Inter } from 'next/font/google';
 import Script from 'next/script';
 
 import GoogleAnalytics from '@/components/Template/GoogleAnalytics';
@@ -8,26 +8,30 @@ import ScrollToTop from '@/components/Template/ScrollToTop';
 import { AUTHOR_NAME, SITE_URL, TWITTER_HANDLE } from '@/lib/utils';
 import './tailwind.css';
 
-const sourceSans = Source_Sans_3({
-  weight: ['400', '700'],
+const geist = Geist({
   subsets: ['latin'],
-  variable: '--font-source-sans',
+  variable: '--font-geist',
   display: 'swap',
   preload: true,
-  adjustFontFallback: true,
 });
 
-const raleway = Raleway({
-  weight: ['400', '800'],
+const geistMono = Geist_Mono({
   subsets: ['latin'],
-  variable: '--font-raleway',
+  variable: '--font-geist-mono',
+  display: 'swap',
+  preload: false,
+});
+
+const inter = Inter({
+  weight: ['400', '700', '800'],
+  subsets: ['latin'],
+  variable: '--font-inter',
   display: 'swap',
   preload: true,
-  adjustFontFallback: true,
 });
 
 const siteDescription =
-  'Member of the Technical Staff at OpenAI, working on Promptfoo and agent security. Previously co-founded Promptfoo, Arthena, and Matroid, and led engineering at Smile ID.';
+  'Engineering Team Lead & Full-Stack Software Engineer specializing in TypeScript, React.js, Node.js, AWS, and Firebase. Based in Doha, Qatar.';
 
 export const metadata: Metadata = {
   title: {
@@ -37,13 +41,15 @@ export const metadata: Metadata = {
   description: siteDescription,
   keywords: [
     AUTHOR_NAME,
-    'OpenAI',
-    'Promptfoo',
-    'agent security',
-    'LLM security',
-    'machine learning',
-    'startup founder',
-    'YC',
+    'Engineering Team Lead',
+    'Full-Stack Engineer',
+    'TypeScript',
+    'React.js',
+    'Node.js',
+    'AWS',
+    'Firebase',
+    'Software Engineer',
+    'Doha Qatar',
   ],
   authors: [{ name: AUTHOR_NAME }],
   creator: AUTHOR_NAME,
@@ -57,7 +63,7 @@ export const metadata: Metadata = {
     description: siteDescription,
     images: [
       {
-        url: '/images/me.jpg',
+        url: '/images/me.png',
         width: 1200,
         height: 630,
         alt: AUTHOR_NAME,
@@ -70,7 +76,7 @@ export const metadata: Metadata = {
     creator: TWITTER_HANDLE,
     title: AUTHOR_NAME,
     description: siteDescription,
-    images: ['/images/me.jpg'],
+    images: ['/images/me.png'],
   },
   robots: {
     index: true,
@@ -93,7 +99,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${sourceSans.variable} ${raleway.variable}`}
+      className={`${geist.variable} ${geistMono.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
       <head>

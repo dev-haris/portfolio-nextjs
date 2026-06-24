@@ -7,9 +7,9 @@
   /* ===================
      FONT FAMILIES
      =================== */
-  --font-sans: var(--font-source-sans), 'Source Sans Pro', Helvetica, sans-serif;
-  --font-heading: var(--font-raleway), 'Raleway', Helvetica, sans-serif;
-  --font-mono: 'Courier New', monospace;
+  --font-sans: var(--font-geist), 'Geist', system-ui, sans-serif;
+  --font-heading: var(--font-inter), 'Inter', system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), 'Geist Mono', 'Courier New', monospace;
 
   /* ===================
      FONT WEIGHTS

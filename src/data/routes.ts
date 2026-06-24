@@ -7,7 +7,7 @@ export interface Route {
 const routes: Route[] = [
   {
     index: true,
-    label: "Muhammad Haris",
+    label: 'Muhammad Haris',
     path: '/',
   },
   {

@@ -4,8 +4,8 @@
 
 // Site configuration
 export const SITE_URL = 'https://mldangelo.com';
-export const AUTHOR_NAME = "Muhammad Haris";
-export const TWITTER_HANDLE = '@dangelosaurus';
+export const AUTHOR_NAME = 'Muhammad Haris';
+export const TWITTER_HANDLE = '';
 
 // Image dimension constants
 export const AVATAR_SIZE = {

@@ -14,9 +14,9 @@ export interface Category {
 const skills: Skill[] = [
   // Languages
   {
-    title: 'Python',
+    title: 'JavaScript',
     competency: 5,
-    category: ['Languages', 'ML Engineering'],
+    category: ['Languages', 'Web Development'],
   },
   {
     title: 'TypeScript',
@@ -24,103 +24,93 @@ const skills: Skill[] = [
     category: ['Languages', 'Web Development'],
   },
   {
+    title: 'HTML & CSS',
+    competency: 5,
+    category: ['Languages', 'Web Development'],
+  },
+  {
     title: 'SQL',
-    competency: 4,
+    competency: 3,
     category: ['Languages', 'Databases'],
   },
-  // AI & LLM
-  {
-    title: 'AI Agents',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'LLM Evaluation',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'AI Red-teaming',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'LLM APIs',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'RAG',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Prompt Engineering',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Vector Databases',
-    competency: 4,
-    category: ['ML Engineering', 'Databases'],
-  },
-  {
-    title: 'PyTorch',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Pandas',
-    competency: 5,
-    category: ['ML Engineering', 'Data Engineering'],
-  },
   // Web Development
+  {
+    title: 'React.js',
+    competency: 5,
+    category: ['Web Development'],
+  },
   {
     title: 'Node.js',
     competency: 5,
     category: ['Web Development'],
   },
   {
-    title: 'FastAPI',
-    competency: 4,
-    category: ['Web Development'],
-  },
-  {
     title: 'Next.js',
-    competency: 3,
+    competency: 4,
     category: ['Web Development'],
   },
-  // Databases
   {
-    title: 'PostgreSQL',
+    title: 'Express.js',
     competency: 4,
-    category: ['Databases'],
+    category: ['Web Development'],
   },
   {
-    title: 'Redis',
-    competency: 3,
-    category: ['Databases'],
+    title: 'REST APIs',
+    competency: 5,
+    category: ['Web Development'],
   },
   // Infrastructure
+  {
+    title: 'Firebase',
+    competency: 4,
+    category: ['Infrastructure'],
+  },
   {
     title: 'AWS',
     competency: 4,
     category: ['Infrastructure'],
   },
   {
-    title: 'Docker',
-    competency: 4,
+    title: 'Git',
+    competency: 5,
     category: ['Infrastructure'],
   },
   {
-    title: 'Kubernetes',
+    title: 'Docker',
     competency: 3,
     category: ['Infrastructure'],
   },
+  // AI & Emerging
   {
-    title: 'Observability',
+    title: 'AI Agents',
+    competency: 3,
+    category: ['AI & Emerging Tech'],
+  },
+  {
+    title: 'RAG',
+    competency: 3,
+    category: ['AI & Emerging Tech'],
+  },
+  {
+    title: 'LangChain',
+    competency: 3,
+    category: ['AI & Emerging Tech'],
+  },
+  // Leadership
+  {
+    title: 'Team Management',
+    competency: 5,
+    category: ['Leadership'],
+  },
+  {
+    title: 'Project Management',
     competency: 4,
-    category: ['Infrastructure', 'ML Engineering'],
+    category: ['Leadership'],
+  },
+  {
+    title: 'Agile / Scrum',
+    competency: 4,
+    category: ['Leadership'],
   },
 ].map((skill) => ({ ...skill, category: skill.category.sort() }));
 
