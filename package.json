@@ -54,7 +54,7 @@
     "jsdom": "^29.1.1",
     "prettier": "^3.8.3",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.2"
+    "vitest": "^4.1.9"
   },
   "browserslist": {
     "production": [
